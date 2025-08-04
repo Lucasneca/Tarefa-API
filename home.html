@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>HomePage</title>
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo-container">
+                <img src="img/Vector.png" alt="Camiseta" class="camiseta">
+                <img src="img/logo_roup{IN}ha 2.png" alt="Estampa" class="estampa">
+            </div>
+            <a href="home.html" class="titulo-home">Roup{IN}nha</a>
+            <button class="admin-btn">
+                <img src="img/user-admin_svgrepo.com.png" alt="Admin Icon" class="admin-icon">
+                Modo administrador
+            </button>
+        </div>
+    </header>
+
+    <div class="add-button-container">
+        <a href="adicionar.html" class="add-btn">+ ADICIONAR</a>
+    </div>
+
+
+    <main class="produtos-container">
+
+    </main>
+
+    <div class="paginacao">
+        <button class="seta" onclick="paginaAnterior()">&#10094;</button>
+        <span id="pagina-atual" class="pagina ativa">1</span>
+        <button class="seta" onclick="proximaPagina()">&#10095;</button>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Endereço</h3>
+                <p>
+                    Av. Milton Tavares de Souza,<br>
+                    s/n - Sala 115 B - Boa Viagem,<br>
+                    Niterói - RJ<br>
+                    CEP: 24210-315
+                </p>
+            </div>
+            <div class="footer-section">
+                <h3>Fale conosco</h3>
+                <p>contato@injunior.com.br</p>
+                <div class="social-icons">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © Copyright 2025. IN Junior. Todos os direitos reservados. Niterói, Brasil.
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

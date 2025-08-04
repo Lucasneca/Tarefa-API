@@ -1,0 +1,303 @@
+/*============== Reset =================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+/*==============HEADER===================*/
+header {
+  background-color: #415FCE;
+  padding: 10px 20px;
+  height: 80px;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo-container {
+  position: relative;
+  width: 55px;
+  height: 55px;
+  margin-left: 100px;
+}
+
+.camiseta {
+  width: 100%;
+  height: 100%;
+}
+
+.estampa {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 18px;
+  transform: translate(-50%, -50%);
+}
+.titulo-home {
+  font-size: 34px;
+  font-weight: bold;
+  color: black; 
+  cursor: pointer;
+  margin:15px;
+  text-align: center;
+  text-decoration: none;
+  transition: text-decoration 0.2s ease;
+}
+.titulo-home:hover {
+  text-decoration: underline;
+}
+
+.admin-btn {
+  display: flex;
+  align-items: center;
+  background-color: #1F9B5F;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 6px 12px;
+  font-size: 13px;
+  cursor: pointer;
+  margin-right: 15px;
+}
+
+.admin-icon {
+  width: 30px;
+  margin-right: 10px;
+}
+
+/*================ Botão Adicionar==================== */
+.add-button-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+  margin-top: 40px;
+}
+
+.add-btn {
+  background-color: #1F9B5F;
+  color: white;
+  padding: 15px;
+  width: 75%;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 20px;
+  text-align: center;
+  text-decoration: none; 
+  cursor: pointer;
+}
+
+
+/* =========================Produtos=============== */
+
+.produtos-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card-produto {
+  background-color: #243B98;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.5rem;
+}
+
+.card-header {
+  position: absolute;
+  width: 100%;
+  padding: 0.5rem 0.8rem;
+  display: flex;
+  justify-content: space-between;
+  z-index: 2;
+}
+
+.nota {
+  font-size: 20px;
+  font-weight: bold;
+  color: black;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.icone-nota {
+  width: 20px;
+  height: 20px;
+}
+
+.icones {
+  display: flex;
+  gap: 10px;
+}
+
+.icone-container .icone {
+  width: 90%;
+  aspect-ratio: 1/1;
+
+}
+.icone-container {
+  background-color: white;
+  border-radius: 50%;
+  padding: 6px;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+}
+
+.icone:hover {
+  transform: scale(1.05);
+}
+
+.icone-container.excluir {
+  background-color: #FA0606;
+}
+
+.icone-container.editar {
+  background-color: #243B98; 
+}
+.imagem-produto {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-bottom: 4px solid #243B98;
+}
+
+.card-conteudo {
+  padding: 1rem;
+  color: white;
+}
+
+.nome {
+  font-size: 18px;
+  font-weight: bold;
+  color: #8CBF26;
+  margin-bottom: 0.2rem;
+}
+
+.categoria {
+  font-size: 14px;
+  text-transform: uppercase;
+  color: white;
+  margin-bottom: 0.3rem;
+}
+
+.descricao {
+  font-size: 13px;
+  color: #dcdcdc;
+  margin-bottom: 0.8rem;
+}
+
+.preco {
+  font-size: 16px;
+  font-weight: bold;
+  color: #8CBF26;
+}
+
+/*==================PAGINAÇÃO===============*/
+.paginacao {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.seta {
+  background: none;
+  border: none;
+  color: #1F9B5F;
+  font-size: 28px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.seta:hover {
+  opacity: 0.7;
+}
+
+.pagina {
+  width: 35px;
+  height: 35px;
+  background-color: #bfb9b9;
+  color: #f0f0f0;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.pagina.ativa {
+  background-color: #1F9B5F;
+  color: white;
+}
+
+
+/* =================FOOTER==================== */
+footer {
+  font-family: Arial, sans-serif;
+}
+
+.footer {
+  background-color: #FCF7F8;
+  color: #274553;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 40px;
+  margin-left: 30px;
+  margin-right: 30px;
+}
+
+.footer-section h3 {
+  color: #4E8098;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.footer-section p {
+  margin: 0;
+  color: #274553;
+  font-size: 14px;
+}
+
+.social-icons {
+  margin-top: 10px;
+  font-size: 20px;
+  display: flex;
+  gap: 10px;
+  color: #1e1e1e;
+}
+
+.footer-bottom {
+  background-color: #415FCE;
+  color: black;
+  text-align: center;
+  font-size: 13px;
+  padding: 8px 15px;
+}
